@@ -1,0 +1,44 @@
+:root {
+    /* Кольори сайту */
+    --color-bg: #F8FCFD;
+    --color-text: #3F5961;
+    --color-accent: #69BFD0;
+    --color-muted: #5F747A;
+    --color-banner: #A9DDF2;
+    --color-card: #E3F3F6;
+    --color-button-text: #263238;
+
+    /* Шрифти */
+    --font-title: 'Montserrat', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+
+    /* Крок відступів */
+    --space-unit: 8px;
+    --space-small: 8px;
+    --space-medium: 16px;
+    --space-large: 24px;
+    --space-extra: 32px;
+
+    /* Додаткові налаштування */
+    --color-header: #FFFFFF;
+    --color-border: #E3F3F6;
+
+    --font-size-small: 14px;
+    --font-size-base: 16px;
+    --font-size-title: 48px;
+
+    --radius-button: 24px;
+    --border-width: 1px;
+
+    --content-width: 600px;
+
+    --transition-speed: 0.25s;
+    --animation-speed: 0.6s;
+    /* Додаткові кольори та розміри */
+    --color-surface: #FFFFFF;
+    --color-table-header: #A9DDF2;
+    --color-table-hover: #F0F8FA;
+
+    --radius-card: 12px;
+    --table-max-width: 900px;
+}

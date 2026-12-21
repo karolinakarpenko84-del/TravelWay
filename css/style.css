@@ -1,0 +1,439 @@
+
+/* Початкові налаштування сторінки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    line-height: 1.6;
+}
+
+
+/* Шапка сайту */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-medium) var(--space-extra);
+    background: var(--color-header);
+    border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.logo {
+    color: var(--color-text);
+    font-family: var(--font-title);
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: var(--space-large);
+    list-style: none;
+}
+
+.nav-item a {
+    color: var(--color-text);
+    text-decoration: none;
+    transition: color var(--transition-speed) ease-out;
+}
+
+.nav-item a:hover {
+    color: var(--color-accent);
+}
+
+.nav-item a:focus {
+    outline: var(--border-width) solid var(--color-accent);
+    outline-offset: var(--space-small);
+}
+
+
+/* Банер */
+.hero {
+    background: var(--color-banner);
+    padding: var(--space-extra);
+}
+
+.hero-eyebrow {
+    color: var(--color-muted);
+    font-size: var(--font-size-small);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    animation: fade-up var(--animation-speed) ease-out both;
+}
+
+.hero-title {
+    max-width: var(--content-width);
+    margin-top: var(--space-medium);
+    font-family: var(--font-title);
+    font-size: var(--font-size-title);
+    line-height: 1.2;
+    animation: fade-up var(--animation-speed) ease-out both;
+}
+
+.hero-text {
+    max-width: var(--content-width);
+    margin-top: var(--space-medium);
+    color: var(--color-muted);
+    animation: fade-up var(--animation-speed) ease-out 0.15s both;
+}
+
+/* Кнопка банера */
+.button {
+    display: inline-block;
+    margin-top: var(--space-large);
+    padding: var(--space-small) var(--space-extra);
+    background: var(--color-accent);
+    color: var(--color-button-text);
+    border-radius: var(--radius-button);
+    text-decoration: none;
+    transition: background var(--transition-speed) ease-out,
+                transform var(--transition-speed) ease-out;
+}
+
+.button:hover {
+    background: var(--color-text);
+    color: var(--color-header);
+    transform: translateY(-2px);
+}
+
+.button:focus {
+    outline: var(--border-width) solid var(--color-text);
+    outline-offset: var(--space-small);
+}
+
+/* Умови отримання документів */
+.delivery {
+    width: 90%;
+    max-width: var(--table-max-width);
+    margin: 50px auto;
+    padding: var(--space-extra);
+    background: var(--color-card);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--radius-card);
+    box-shadow: 0 6px 20px rgba(63, 89, 97, 0.07);
+}
+
+.delivery-title {
+    margin-bottom: var(--space-small);
+    font-family: var(--font-title);
+    font-size: 26px;
+    text-align: center;
+}
+
+.delivery-description {
+    margin-bottom: var(--space-large);
+    color: var(--color-muted);
+    text-align: center;
+}
+
+.delivery-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--color-surface);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.delivery-table caption {
+    padding: var(--space-medium);
+    color: var(--color-muted);
+    font-size: var(--font-size-small);
+}
+
+.delivery-table th {
+    padding: var(--space-medium);
+    background: var(--color-table-header);
+    color: var(--color-button-text);
+    text-align: left;
+    font-weight: 600;
+}
+
+.delivery-table td {
+    padding: var(--space-medium);
+    border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.delivery-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.delivery-table tbody tr:hover {
+    background: var(--color-table-hover);
+}
+
+/* Форма замовлення туру */
+.order {
+    width: 90%;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: var(--space-extra);
+    background: var(--color-surface);
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--radius-card);
+    box-shadow: 0 6px 20px rgba(63, 89, 97, 0.07);
+}
+
+.order-title {
+    margin-bottom: var(--space-small);
+    font-family: var(--font-title);
+    font-size: 28px;
+    text-align: center;
+}
+
+.order-description {
+    margin-bottom: var(--space-large);
+    color: var(--color-muted);
+    text-align: center;
+}
+
+.order-form p {
+    margin-bottom: var(--space-medium);
+}
+
+.order-form label {
+    display: block;
+    margin-bottom: var(--space-small);
+    font-weight: 600;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: var(--border-width) solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    transition: border-color var(--transition-speed) ease,
+                box-shadow var(--transition-speed) ease;
+}
+
+.order-form input:focus,
+.order-form select:focus,
+.order-form textarea:focus {
+    outline: none;
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(105, 191, 208, 0.2);
+}
+
+.order-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.order-form button {
+    display: block;
+    width: 100%;
+    margin-top: var(--space-large);
+    padding: 14px;
+    border: none;
+    border-radius: var(--radius-button);
+    background: var(--color-accent);
+    color: var(--color-button-text);
+    font-family: var(--font-title);
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background var(--transition-speed) ease-out,
+                transform var(--transition-speed) ease-out;
+}
+
+.order-form button:hover {
+    background: var(--color-text);
+    color: var(--color-header);
+    transform: translateY(-2px);
+}
+
+.order-form button:focus {
+    outline: 2px solid var(--color-text);
+    outline-offset: 3px;
+}
+
+
+/* Каталог туристичних напрямків */
+.catalog {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-large);
+    padding: var(--space-extra);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.catalog-title {
+    grid-column: 1 / -1;
+    margin-bottom: var(--space-small);
+    font-family: var(--font-title);
+    font-size: 28px;
+    text-align: center;
+}
+
+/* Картки туристичних напрямків */
+.tour-card {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-medium);
+    background: var(--color-card);
+    border-radius: var(--radius-card);
+    transition: transform var(--transition-speed) ease-out,
+                box-shadow var(--transition-speed) ease-out;
+}
+
+.tour-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.tour-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: var(--radius-card);
+}
+
+.tour-card h3 {
+    margin-top: var(--space-medium);
+    font-family: var(--font-title);
+    font-size: 20px;
+}
+
+.tour-card p {
+    margin-top: var(--space-small);
+    color: var(--color-muted);
+}
+
+/* Планшет */
+@media (min-width: 768px) {
+    .catalog {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Комп'ютер */
+@media (min-width: 1200px) {
+    .catalog {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+/* Плавна поява елементів банера */
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Налаштування для користувачів, які зменшують анімацію */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* Підвал сайту */
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-large);
+    padding: var(--space-large);
+    background: var(--color-text);
+    color: var(--color-header);
+}
+
+.footer-column {
+    flex: 1;
+}
+
+.footer-column h3 {
+    margin-bottom: var(--space-small);
+    font-family: var(--font-title);
+}
+
+.footer-column p {
+    margin-bottom: var(--space-small);
+    font-size: var(--font-size-small);
+}
+
+.footer-column a {
+    color: var(--color-header);
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: var(--color-accent);
+}
+
+
+/* Основний контейнер сторінки */
+.site-main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Адаптивність для телефонів */
+@media (max-width: 767px) {
+    .site-header {
+        flex-direction: column;
+        gap: var(--space-medium);
+        padding: var(--space-medium);
+    }
+
+    .main-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: var(--space-medium);
+    }
+
+    .hero {
+        padding: var(--space-large);
+    }
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .catalog {
+        padding: var(--space-medium);
+    }
+
+    .delivery {
+        margin: var(--space-medium);
+        padding: var(--space-medium);
+        overflow-x: auto;
+    }
+
+    .delivery-table {
+        min-width: 500px;
+    }
+
+    .order {
+        padding: var(--space-medium);
+    }
+
+    .site-footer {
+        flex-direction: column;
+        gap: var(--space-large);
+    }
+}
