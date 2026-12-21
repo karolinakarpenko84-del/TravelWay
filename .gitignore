@@ -2,3 +2,14 @@
 .DS_Store
 Thumbs.db
 *.log
+```gitignore
+# Microsoft Word temporary files
+~$*.docx
+
+# Word documents
+*.docx
+
+# Temporary files
+*.tmp
+*.bak
+```
